@@ -1,0 +1,36 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gateway on Demand | Lesson Library</title>
+<style>
+:root{color-scheme:light;--ink:#203747;--muted:#596b75;--line:#d9e1e5;--paper:#f5f7f8;--accent:#286e75}*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--paper)}header{background:#203747;color:white;padding:46px 24px 40px}header>div,main,footer{max-width:1040px;margin:auto}.brand{font-size:.78rem;letter-spacing:.17em;font-weight:650;color:#cce4e2}h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.15;margin:12px 0 7px;font-weight:680}header p{margin:0;color:#e2ebef}main{padding:32px 24px 48px}h2{font-size:1.3rem;margin:0}.intro{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}.count{color:var(--muted);font-size:.9rem}.tools{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}.tools input,.tools select{border:1px solid #a9b9c1;background:white;border-radius:8px;padding:11px 13px;font:inherit;color:var(--ink)}.tools input{flex:1;min-width:180px}.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}.lesson{display:flex;flex-direction:column;align-items:flex-start;gap:10px;text-decoration:none;color:var(--ink);background:white;border:1px solid var(--line);border-radius:11px;padding:21px;min-height:145px;transition:border-color .15s,box-shadow .15s}.lesson:hover{border-color:var(--accent);box-shadow:0 3px 12px #20374715}.lesson:focus-visible, input:focus-visible,select:focus-visible{outline:3px solid #388a92;outline-offset:3px}.lesson h3{margin:0;font-size:1.2rem;line-height:1.35;overflow-wrap:anywhere}.tag{font-size:.73rem;font-weight:650;letter-spacing:.07em;color:#286e75;text-transform:uppercase}.enter{margin-top:auto;font-weight:650;color:#22646b;font-size:.9rem}.empty{border:1px dashed #a9b9c1;background:white;border-radius:10px;padding:24px;color:var(--muted)}[hidden]{display:none!important}footer{border-top:1px solid var(--line);padding:20px 24px 32px;font-size:.85rem;color:var(--muted)}footer a{color:var(--accent)}
+</style>
+</head>
+<body><header><div><div class="brand">GLOHIMA · INDEPENDENT ENGLISH LEARNING</div><h1>Gateway on Demand</h1><p>Explore the lesson library and learn at your own pace.</p></div></header>
+<main><div class="intro"><h2>Lesson library</h2><span class="count" id="count" aria-live="polite"></span></div>
+<div class="tools" id="tools" hidden><input type="search" id="query" aria-label="Search lessons" placeholder="Search lessons…"><select id="level" aria-label="Filter by level"><option value="">All levels</option></select></div>
+<div class="list" id="list">
+{% assign files = site.static_files | sort: 'name' %}
+{% for file in files %}
+  {% assign root_path = '/' | append: file.name %}
+  {% if file.extname == '.html' and file.path == root_path and file.name != 'index.html' and file.name != '404.html' %}
+  <a class="lesson" href="{{ file.name | uri_escape | escape }}" data-file="{{ file.name | escape }}"><span class="tag">Lesson</span><h3>{{ file.basename | replace: '-', ' ' | replace: '_', ' ' | escape }}</h3><span class="enter">Open lesson →</span></a>
+  {% endif %}
+{% endfor %}
+</div><p id="empty" class="empty" hidden>No lessons have been published yet.</p>
+<noscript><p>All published lessons are listed above by filename.</p></noscript></main>
+<footer>Gateway on Demand · <a href="https://www.glohima.com/">Return to GLOHIMA</a></footer>
+<script>
+(()=>{const list=document.getElementById('list'),cards=Array.from(list.querySelectorAll('.lesson')),count=document.getElementById('count'),empty=document.getElementById('empty'),tools=document.getElementById('tools'),query=document.getElementById('query'),level=document.getElementById('level');
+const collator=new Intl.Collator('en',{numeric:true,sensitivity:'base'});cards.sort((a,b)=>collator.compare(a.dataset.file,b.dataset.file)).forEach(a=>list.append(a));
+function filter(){const q=query.value.trim().toLowerCase(),l=level.value;let n=0;for(const a of cards){const show=(!q||(a.textContent+' '+a.dataset.file).toLowerCase().includes(q))&&(!l||a.dataset.level===l);a.hidden=!show;if(show)n++;}count.textContent=n+' '+(n===1?'lesson':'lessons');empty.hidden=n!==0;empty.textContent=cards.length?'No lessons match your search.':'No lessons have been published yet.';}
+query.addEventListener('input',filter);level.addEventListener('change',filter);tools.hidden=!cards.length;filter();
+function decode(s){const t=document.createElement('textarea');t.innerHTML=s;return t.value.trim();}
+// Metadata is optional: every file remains accessible even if this request fails.
+async function enrich(a){try{const res=await fetch(a.href);if(!res.ok)return;const html=await res.text();const title=html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i);if(title){const name=decode(title[1]).replace(/\s*\|\s*Gateway on Demand\s*$/i,'').trim();if(name)a.querySelector('h3').textContent=name;}const lev=html.match(/<div\s+class=["']level["']\s*>([^<]*)<\/div>/i);if(lev){const value=decode(lev[1]);if(value){a.dataset.level=value;a.querySelector('.tag').textContent=value;}}}catch(e){/* Keep filename fallback. */}}
+(async()=>{for(let i=0;i<cards.length;i+=6){await Promise.all(cards.slice(i,i+6).map(enrich));const levels=[...new Set(cards.map(a=>a.dataset.level).filter(Boolean))].sort(collator.compare);const selected=level.value;level.replaceChildren(new Option('All levels',''),...levels.map(l=>new Option(l,l)));level.value=levels.includes(selected)?selected:'';filter();}})();})();
+</script></body></html>
