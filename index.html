@@ -20,7 +20,7 @@ layout: null
 <button class="collection" id="open-button" type="button" aria-pressed="false" aria-controls="list"><strong>Open Lessons</strong><span>Independent, self-paced English learning.</span></button>
 </div>
 <div class="intro"><h2 id="collection-title">Course Lessons</h2><span class="count" id="count" aria-live="polite"></span></div>
-<div class="year-menu" id="years" aria-label="Academic years"></div><p id="status" class="status" role="status" hidden></p>
+<div class="year-menu" id="years" aria-label="Course groups"></div><p id="status" class="status" role="status" hidden></p>
 <div class="tools" id="tools" hidden><input type="search" id="query" aria-label="Search lessons" placeholder="Search lessons…"><select id="level" aria-label="Filter by level"><option value="">All levels</option></select></div>
 <div class="list" id="list">
 {% assign files = site.static_files | sort: 'path' %}
@@ -49,9 +49,9 @@ layout: null
 <script>
 (()=>{
 const $=id=>document.getElementById(id),list=$('list'),count=$('count'),empty=$('empty'),tools=$('tools'),query=$('query'),level=$('level'),years=$('years'),status=$('status');
-const collator=new Intl.Collator('en',{numeric:true,sensitivity:'base'}), cards=new Map(), knownYears=new Set(['2026-2027']);
+const collator=new Intl.Collator('en',{numeric:true,sensitivity:'base'}), cards=new Map(), knownYears=new Set();
 let current=location.hash==='#open-lessons'?'open':'course', year='all', loading=true, failure=false;
-function pathInfo(raw){const path=raw.replace(/^\/+/,''),parts=path.split('/'),name=parts.at(-1);if(!/\.html?$/i.test(name)||/^(index|404)\.html?$/i.test(name))return null;const collection=parts[0]==='open-lessons'?'open':parts[0]==='course-lessons'||parts.length===1?'course':null;if(!collection)return null;return {path,name,collection,year:collection==='course'&&parts.length>2&&/^\d{4}-\d{4}$/.test(parts[1])?parts[1]:''};}
+function pathInfo(raw){const path=raw.replace(/^\/+/,''),parts=path.split('/'),name=parts.at(-1);if(!/\.html?$/i.test(name)||/^(index|404)\.html?$/i.test(name))return null;const collection=parts[0]==='open-lessons'?'open':parts[0]==='course-lessons'||parts.length===1?'course':null;if(!collection)return null;return {path,name,collection,year:collection==='course'&&parts.length>2?parts[1]:''};}
 function node(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;}
 function add(raw,existing){const info=pathInfo(raw);if(!info||cards.has(info.path)){if(existing)existing.remove();return;}const a=existing||node('a','lesson');a.href=new URL(info.path.split('/').map(encodeURIComponent).join('/'),location.href).href;Object.assign(a.dataset,info);a.dataset.file=info.name;if(info.year)knownYears.add(info.year);a.replaceChildren(node('span','tag','Lesson'),node('h3','',info.name.replace(/\.html?$/i,'').replace(/[-_]/g,' ')));if(info.year)a.append(node('span','year',info.year));a.append(node('span','enter','Open lesson →'));cards.set(info.path,a);if(!existing)list.append(a);}
 for(const a of [...list.querySelectorAll('.lesson')])add(a.dataset.path||'',a);
@@ -59,7 +59,7 @@ function sort(){[...cards.values()].sort((a,b)=>collator.compare(a.dataset.path,
 function group(){return [...cards.values()].filter(a=>a.dataset.collection===current&&(current!=='course'||year==='all'||a.dataset.year===year));}
 function filter(){const q=query.value.trim().toLowerCase(),l=level.value,g=group(),set=new Set(g);let n=0;for(const a of cards.values()){const show=set.has(a)&&(!q||(a.textContent+' '+a.dataset.file).toLowerCase().includes(q))&&(!l||a.dataset.level===l);a.hidden=!show;if(show)n++;}tools.hidden=!g.length;count.textContent=loading&&!n?'Checking…':n+' '+(n===1?'lesson':'lessons');empty.hidden=n!==0||loading;empty.textContent=g.length?'No lessons match your search.':failure?'The catalogue could not check GitHub for new lessons. Try refreshing.':current==='open'?'Open lessons will appear here as they are published.':'No course lessons found in this selection.';}
 function levels(){const available=[...new Set(group().map(a=>a.dataset.level).filter(Boolean))].sort(collator.compare), selected=level.value;level.replaceChildren(new Option('All levels',''),...available.map(l=>new Option(l,l)));level.value=available.includes(selected)?selected:'';}
-function yearMenu(){years.hidden=current!=='course';years.replaceChildren();if(current!=='course')return;const vals=[['all','All years'],...[...knownYears].sort(collator.compare).reverse().map(y=>[y,y])];for(const [v,label] of vals){const b=node('button','',label);b.type='button';b.setAttribute('aria-pressed',String(year===v));b.onclick=()=>{year=v;query.value='';level.value='';yearMenu();levels();filter();};years.append(b);}}
+function yearMenu(){years.hidden=current!=='course';years.replaceChildren();if(current!=='course')return;const vals=[['all','All course groups'],...[...knownYears].sort(collator.compare).map(y=>[y,y])];for(const [v,label] of vals){const b=node('button','',label);b.type='button';b.setAttribute('aria-pressed',String(year===v));b.onclick=()=>{year=v;query.value='';level.value='';yearMenu();levels();filter();};years.append(b);}}
 function select(c){current=c;year='all';$('course-button').setAttribute('aria-pressed',String(c==='course'));$('open-button').setAttribute('aria-pressed',String(c==='open'));$('collection-title').textContent=c==='course'?'Course Lessons':'Open Lessons';query.value='';level.value='';yearMenu();levels();filter();}
 $('course-button').onclick=()=>{location.hash='course-lessons';select('course');};$('open-button').onclick=()=>{location.hash='open-lessons';select('open');};window.addEventListener('hashchange',()=>{const next=location.hash==='#open-lessons'?'open':'course';if(next!==current)select(next);});query.addEventListener('input',filter);level.addEventListener('change',filter);
 function showStatus(message,retry=false){status.replaceChildren(document.createTextNode(message));status.hidden=!message;if(retry){const b=node('button','','Retry');b.type='button';b.onclick=discover;status.append(document.createTextNode(' '),b);}}
@@ -68,8 +68,8 @@ async function discover(){loading=true;failure=false;showStatus('Checking the le
 // paths from a previously generated Pages catalogue into the current tree.
 const currentPaths=new Set(data.tree.filter(item=>item.type==='blob').map(item=>pathInfo(item.path)?.path).filter(Boolean));
 for(const [path,card] of cards){if(!currentPaths.has(path)){card.remove();cards.delete(path);}}
-knownYears.clear();knownYears.add('2026-2027');
-for(const item of data.tree){if(item.type==='tree'){const m=item.path.match(/^course-lessons\/(\d{4}-\d{4})$/);if(m)knownYears.add(m[1]);}else if(item.type==='blob'){add(item.path);const info=pathInfo(item.path);if(info?.year)knownYears.add(info.year);}}
+knownYears.clear();
+for(const item of data.tree){if(item.type==='tree'){const m=item.path.match(/^course-lessons\/([^/]+)$/);if(m&&!/^\d{4}-\d{4}$/.test(m[1]))knownYears.add(m[1]);}else if(item.type==='blob'){add(item.path);const info=pathInfo(item.path);if(info?.year)knownYears.add(info.year);}}
 if(year!=='all'&&!knownYears.has(year))year='all';
 showStatus('');}catch(e){failure=true;showStatus(cards.size?'Showing the published catalogue; GitHub could not check for additions.':'GitHub could not check the lesson folders.',true);}finally{loading=false;sort();yearMenu();levels();filter();}const all=[...cards.values()];for(let i=0;i<all.length;i+=6){await Promise.all(all.slice(i,i+6).map(enrich));levels();filter();}}
 select(current);sort();discover();
