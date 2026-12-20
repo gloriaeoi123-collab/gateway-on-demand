@@ -20,4 +20,8 @@ Independent English learning lessons and resources by GLOHIMA.
 
 The original B2 URLs for Paths 01 and 02 are retained for existing bookmarks. Path 03 is Extended Skills and Language Practice, a reusable course learning path; the Christmas 2026–2027 assignment links to it. Do not copy interactive activities into this repository: the paths link to the permanent Gateway Interactive repository. See LEARNING_PATHS.md for the activity allocation.
 
-Each Learning Path uses the same eight-category structure: Reading, Listening, Writing, Mediation, Pronunciation, Speaking Practice, Oral Language Training, and Use of English. Unallocated categories are marked Not yet included.
+Each Learning Path uses the same nine-category structure: Reading, Listening, Writing, Mediation, Pronunciation, Speaking Practice, Oral Language Training, Use of English, and EOI Certification Exam Practice. Unallocated categories are marked Not yet included.
+
+The C1 2026–2027 Christmas assignment links to C1 Learning Path 05 (Extended Skills and Language Practice). The path contains three new independent production tasks directly on its page; they do not require a separate Gateway Interactive upload.
+
+The ninth category links directly to authentic EOI papers issued by other autonomous communities. The full examination allocation, verification status and source links are recorded in LEARNING_PATHS.md. Both Christmas assignments point to the 2026 Castilla-La Mancha receptive-skills exam inside their permanent path.

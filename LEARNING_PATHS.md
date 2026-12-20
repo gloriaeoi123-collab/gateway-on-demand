@@ -1,6 +1,6 @@
 # Gateway on Demand — Learning Paths
 
-Course Lessons: permanent, reusable combinations of Gateway Interactive activities. No interactive activity is repeated in this batch. The Christmas Practice 2026–2027 assignment links to B2 Learning Path 03 — Extended Skills and Language Practice. The permanent path is not named for Christmas and can be used at any time. Open Lessons remain unchanged.
+Course Lessons: permanent, reusable combinations of Gateway Interactive activities. No interactive activity is repeated in this batch. The Christmas Practice 2026–2027 assignment links to B2 Learning Path 03 — Extended Skills and Language Practice. The C1 Christmas Practice 2026–2027 assignment links to C1 Learning Path 05 — Extended Skills and Language Practice. These permanent paths are not named for Christmas and can be used at any time. Open Lessons remain unchanged.
 
 The first two B2 Learning Paths retain their original activities and gain one complementary activity each. The new writing and mediation workshops link to their respective Gateway Interactive update files. They must already be published in Gateway Interactive for the public links to work.
 
@@ -15,6 +15,7 @@ The first two B2 Learning Paths retain their original activities and gain one co
 6. Speaking Practice
 7. Oral Language Training
 8. Use of English
+9. EOI Certification Exam Practice
 
 Categories that do not yet have an allocated activity are visible but marked “Not yet included”. Add new original activities as the repository grows. Distinguish Speaking Practice from Oral Language Training (Transfers, Language Gym, Language Reactivation and Memory Lab).
 
@@ -104,6 +105,52 @@ Categories that do not yet have an allocated activity are visible but marked “
 - [hb-01-upgrading-selective-nominalisation.html](https://gloriaeoi123-collab.github.io/gateway-interactive/activities/06-Upgrading/hb-01-upgrading-selective-nominalisation.html)
 - [hb-03-phrasal-verb-transformations-ON-OUT-UP.html](https://gloriaeoi123-collab.github.io/gateway-interactive/activities/10-Use%20of%20English-Vocabulary/hb-03-phrasal-verb-transformations-ON-OUT-UP.html)
 - [hb-language-reactivation-c1.html](https://gloriaeoi123-collab.github.io/gateway-interactive/activities/12-Language%20Reactivation/hb-language-reactivation-c1.html)
+
+### C1 — Learning Path 05 · Extended Skills and Language Practice
+
+- [hb-c1-wic-02-fruit-never-reaches-shelf.html](https://gloriaeoi123-collab.github.io/gateway-interactive/activities/03-Readings/words-in-context/hb-c1-wic-02-fruit-never-reaches-shelf.html)
+- [hb-c1-wic-03-art-letting-building-age.html](https://gloriaeoi123-collab.github.io/gateway-interactive/activities/03-Readings/words-in-context/hb-c1-wic-03-art-letting-building-age.html)
+- [hb-c1-wic-04-forecast-changes-future.html](https://gloriaeoi123-collab.github.io/gateway-interactive/activities/03-Readings/words-in-context/hb-c1-wic-04-forecast-changes-future.html)
+- [hb-c1-wic-10-apology-without-admission.html](https://gloriaeoi123-collab.github.io/gateway-interactive/activities/03-Readings/words-in-context/hb-c1-wic-10-apology-without-admission.html)
+- [mb-02-reading-who-goes-first.html](https://gloriaeoi123-collab.github.io/gateway-interactive/activities/03-Readings/mb-02-reading-who-goes-first.html)
+- [hb-02-phrasal-verbs-out-on-up.html](https://gloriaeoi123-collab.github.io/gateway-interactive/activities/10-Use%20of%20English-Vocabulary/hb-02-phrasal-verbs-out-on-up.html)
+- [mb-01-reading-tourism-and-city-life-vocabulary-hunt.html](https://gloriaeoi123-collab.github.io/gateway-interactive/activities/03-Readings/mb-01-reading-tourism-and-city-life-vocabulary-hunt.html)
+- [mb-02-transfers-tourism-and-city-life-grammar-patterns.html](https://gloriaeoi123-collab.github.io/gateway-interactive/activities/05-Transfers/mb-02-transfers-tourism-and-city-life-grammar-patterns.html)
+- [c1-02-connected-developments.html](https://gloriaeoi123-collab.github.io/gateway-interactive/activities/01-Flashcards/c1-02-connected-developments.html)
+- [c1-03-reactions-and-surprise.html](https://gloriaeoi123-collab.github.io/gateway-interactive/activities/01-Flashcards/c1-03-reactions-and-surprise.html)
+
+Independent tasks embedded in this path (not duplicate Gateway Interactive activities): Retail Standards and Food Waste (essay); Conserving a Historic Building (written mediation); Safety Beyond the Statistics (speaking).
+
+## Official EOI Certification Exam Practice — allocation
+
+A distinct official examination set has been allocated to each of the 12 permanent paths. Only official external links are used: no examination material is copied into Gateway on Demand. The Valencian sample and Madrid 2021/2026 are excluded. The 2026 Castilla-La Mancha B2 and C1 ZIPs were downloaded and inspected; both include the reading and listening papers, three MP3 files and their two keys. The remaining Castilla-La Mancha ZIP links are drawn from the published official archive; their individual contents were not inspected. The Canary Islands 2025 papers and keys were opened and the audio URLs are published on the official archive (audio playback not tested). The teacher may swap any sample already used by a particular class.
+
+- **B2 Path 01** — Castilla-La Mancha · 2023 ordinary session · [Download ZIP](https://educacion.castillalamancha.es/sites/default/files/2025-01/IN_B2_23_ORDINARIA.zip)
+- **B2 Path 02** — Castilla-La Mancha · 2024 ordinary session · [Download ZIP](https://educacion.castillalamancha.es/sites/default/files/2025-01/IN_B2_23_24_ORDINARIA.zip)
+- **B2 Path 03** — Castilla-La Mancha · 2026 ordinary session · [Download ZIP](https://educacion.castillalamancha.es/sites/default/files/2026-07/IN_B2_25_26_ORDINARIA.zip)
+- **B2 Path 04** — Canary Islands · 2025 ordinary session · [Official source](https://www.gobiernodecanarias.org/educacion/web/idiomas/pruebas/pruebas_certificacion/documentos_interes/modelos-pruebas-cert-eoi/)
+  - [Reading paper (PDF)](https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/idiomas/_galerias/descargas/pruebas_certificacion_eoi_24_25/ingles/b2/20251128_1_ing_b2_cte_exa.pdf)
+  - [Listening paper (PDF)](https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/idiomas/_galerias/descargas/pruebas_certificacion_eoi_24_25/ingles/b2/20251128_3_ing_b2_cto_exa.pdf)
+  - [Listening recording (MP3)](https://www.gobiernodecanarias.org/educacion/web/dts/educacion/idiomas/pruebas_certificacion/25-26/multimedia/pce/ingles/20251128_4_ing_b2_cto_audio.mp3)
+  - [Reading answer key (PDF)](https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/idiomas/_galerias/descargas/pruebas_certificacion_eoi_24_25/ingles/b2/20251128_2_ing_b2_cte_cr.pdf)
+  - [Listening answer key (PDF)](https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/idiomas/_galerias/descargas/pruebas_certificacion_eoi_24_25/ingles/b2/20251128_5_ing_b2_cto_cr.pdf)
+- **B2 Path 05** — Castilla-La Mancha · 2024 extraordinary session · [Download ZIP](https://educacion.castillalamancha.es/sites/default/files/2025-01/IN_B2_23_24_EXTRAORDINARIA.zip)
+- **B2 Path 06** — Castilla-La Mancha · 2025 ordinary session · [Download ZIP](https://educacion.castillalamancha.es/sites/default/files/2025-06/IN_B2_24_25_ORDINARIA.zip)
+- **B2 Path 07** — Castilla-La Mancha · 2025 extraordinary session · [Download ZIP](https://educacion.castillalamancha.es/sites/default/files/2025-11/IN_B2_24_25_EXTRAORDINARIA.zip)
+- **C1 Path 01** — Castilla-La Mancha · 2024 ordinary session · [Download ZIP](https://educacion.castillalamancha.es/sites/default/files/2025-01/IN_C1_23_24_ORDINARIA.zip)
+- **C1 Path 02** — Castilla-La Mancha · 2025 ordinary session · [Download ZIP](https://educacion.castillalamancha.es/sites/default/files/2025-06/2025_IN_C1_24_25_ORDINARIA.zip)
+- **C1 Path 03** — Canary Islands · 2025 ordinary session · [Official source](https://www.gobiernodecanarias.org/educacion/web/idiomas/pruebas/pruebas_certificacion/documentos_interes/modelos-pruebas-cert-eoi/)
+  - [Reading paper (PDF)](https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/idiomas/_galerias/descargas/pruebas_certificacion_eoi_24_25/ingles/c1/20251128_1_ing_c1_cte_exa.pdf)
+  - [Listening paper (PDF)](https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/idiomas/_galerias/descargas/pruebas_certificacion_eoi_24_25/ingles/c1/20251128_3_ing_c1_cto_exa.pdf)
+  - [Listening recording (MP3)](https://www.gobiernodecanarias.org/educacion/web/dts/educacion/idiomas/pruebas_certificacion/25-26/multimedia/pce/ingles/20251128_4_ing_c1_cto_audio.mp3)
+  - [Reading answer key (PDF)](https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/idiomas/_galerias/descargas/pruebas_certificacion_eoi_24_25/ingles/c1/20251128_2_ing_c1_cte_cr.pdf)
+  - [Listening answer key (PDF)](https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/idiomas/_galerias/descargas/pruebas_certificacion_eoi_24_25/ingles/c1/20251128_5_ing_c1_cto_cr.pdf)
+- **C1 Path 04** — Castilla-La Mancha · 2025 extraordinary session · [Download ZIP](https://educacion.castillalamancha.es/sites/default/files/2025-11/IN_C1_24_25_EXTRAORDINARIA.zip)
+- **C1 Path 05** — Castilla-La Mancha · 2026 ordinary session · [Download ZIP](https://educacion.castillalamancha.es/sites/default/files/2026-07/IN_C1_25_26_ORDINARIA.zip)
+
+Official archive sources: [Castilla-La Mancha](https://educacion.castillalamancha.es/idiomas/modelos-de-pruebas-de-certificacion-de-nivel-de-idiomas-y-de-actividades-de-produccion-coproduccion) · [Canary Islands](https://www.gobiernodecanarias.org/educacion/web/idiomas/pruebas/pruebas_certificacion/documentos_interes/modelos-pruebas-cert-eoi/)
+
+Reserve source for future paths: [Navarra — English B2 and C1 models](https://www.educacion.navarra.es/web/dpto/modelos-de-examen-ingl%C3%A9s).
 
 ## Upload
 
