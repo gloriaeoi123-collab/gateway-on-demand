@@ -1,6 +1,6 @@
 # Gateway on Demand — Learning Paths
 
-Course Lessons: permanent, reusable combinations of Gateway Interactive activities. No interactive activity is repeated in this batch. The Christmas Practice 2026–2027 assignment links to B2 Learning Path 03 — Extended Skills and Language Practice. The C1 Christmas Practice 2026–2027 assignment links to C1 Learning Path 05 — Extended Skills and Language Practice. These permanent paths are not named for Christmas and can be used at any time. Open Lessons remain unchanged.
+Course Lessons: permanent, reusable combinations of Gateway Interactive activities. The original activity allocations remain unchanged. An empty B2.1 Exam Practice category is reserved in all seven B2 paths for future use. B2 Learning Path 03 and C1 Learning Path 05 (Extended Skills and Language Practice) are permanent, reusable paths. The original course-specific Christmas 2026–2027 assignments are hidden from the catalogue; their direct URLs remain valid. Open Lessons remain unchanged.
 
 The first two B2 Learning Paths retain their original activities and gain one complementary activity each. The new writing and mediation workshops link to their respective Gateway Interactive update files. They must already be published in Gateway Interactive for the public links to work.
 
@@ -15,7 +15,10 @@ The first two B2 Learning Paths retain their original activities and gain one co
 6. Speaking Practice
 7. Oral Language Training
 8. Use of English
-9. EOI Certification Exam Practice
+9. B2.1 Exam Practice (B2 paths only; not yet included)
+10. EOI Certification Exam Practice (category 9 on C1 paths)
+
+B2.1 Exam Practice is reserved for optional exam practice appropriate to the 1B2 course, separate from full certification papers. No activity is assigned to it yet.
 
 Categories that do not yet have an allocated activity are visible but marked “Not yet included”. Add new original activities as the repository grows. Distinguish Speaking Practice from Oral Language Training (Transfers, Language Gym, Language Reactivation and Memory Lab).
 
